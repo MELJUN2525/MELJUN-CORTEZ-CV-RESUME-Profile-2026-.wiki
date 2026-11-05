@@ -12,7 +12,7 @@ Welcome to the **MELJUN-CORTEZ-CV-RESUME-Profile-2026**- wiki!
 
 •** LinkedIn:** Meljun Cortes Profile
 • **Facebook:** Active public profiles including @MELJUN3535 and @MELJUN[1](https://www.google.com/goto?url=CAESZAHEIkXXBvrnwmzRDgzIPo9zrqVSCiNMUDGz6uSIaDaBo7laenA1mJ96KTSVqnUN026uLLO2vug5PXblpLCMuZX4rZQOjqi_Ru3_NwGsvUT5Xn_eI6shi8ThBXC4TZaTY-pFoK4)976.
-• <img width="1379" height="640" alt="_PSITE_NCR_2019_Data_Science_" src="https://github.com/user-attachments/assets/e05134c9-432c-45f5-8c24-83d470cafbfb" /> @meljun[2](https://www.google.com/goto?url=CAESkAEBxCJF12mTSlLosCXVuESP47vZytVUO50KoB3qny6ObZB7q8fGx3XTs7zQkW1laNHoO5_QQUx8R3rYRZv80v_YTfX2iBDDeUjZuyvGrw1ktZGTfC8s8OLNknuNHHlFff2Bvn7EgNixWzECjeJOBJpjvmI0RubuX69kZs4HELPvLNWuTa2YGbizXoTM-k-ytd0)525
+@meljun[2](https://www.google.com/goto?url=CAESkAEBxCJF12mTSlLosCXVuESP47vZytVUO50KoB3qny6ObZB7q8fGx3XTs7zQkW1laNHoO5_QQUx8R3rYRZv80v_YTfX2iBDDeUjZuyvGrw1ktZGTfC8s8OLNknuNHHlFff2Bvn7EgNixWzECjeJOBJpjvmI0RubuX69kZs4HELPvLNWuTa2YGbizXoTM-k-ytd0)525
 
 **Meljun Cortes** is an academic focused in the field of Information Technology (IT) and Computer Science. He serves as an Assistant Professor IV at the Pamantasan ng Lungsod ng Taguig / Taguig City University (TCU).
 
@@ -381,7 +381,4 @@ Meljun Cortes has received institutional honors validating his performance in in
 
 Meljun Cortes, MSIT (Cand.), MPA, MBA, DPA (Cand.), is a highly accomplished Assistant Professor IV at Taguig City University, possessing over two decades of multifaceted expertise bridging Information Technology instruction, systems engineering, and public administration. Specializing in software development lifecycles, database management architectures, and mobile application engineering, he instructs advanced programming languages including Java, C++, and SQL. A dedicated researcher and author published by Rex Publishing, his academic insights focus on civic management tools and software usability frameworks. Professor Cortes pairs his classroom leadership—evidenced by consecutive perfect "Outstanding" faculty evaluation scores—with robust institutional service as a computing thesis advisor, government-certified IT encoder, and multi-disciplinary TESDA National Certificate holder. His professional path is driven by active memberships in the Information Security Officers Group (ISOG) and the Philippine Society of Information Technology Educators (PSITE), alongside a commitment to digital transformation through community IT volunteerism.
 
-<img width="3608" height="1194" alt="IBM_JRU_Seminar_2012_f" src="https://github.com/user-attachments/assets/a39d7337-e34d-4399-91cc-fd59c6b920c7" />
-<img width="3396" height="1301" alt="IBM_JRU_Seminar_2012_e" src="https://github.com/user-attachments/assets/6cbff4f9-480b-4362-8764-2915459a3bd5" />
-<img width="891" height="484" alt="IBM_JRU_Seminar_2012_edited" src="https://github.com/user-attachments/assets/eda114df-da81-4752-b71a-49ad170bcd36" />
-<img width="3481" height="2490" alt="IBM_JRU_Seminar_2012_c" src="https://github.com/user-attachments/assets/5245bb9e-e82c-4c22-a516-51aa824ceba5" />
+<img width="1379" height="640" alt="_PSITE_NCR_2019_Data_Science_" src="https://github.com/user-attachments/assets/e05134c9-432c-45f5-8c24-83d470cafbfb" /> 
